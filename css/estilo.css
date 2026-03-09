@@ -20,7 +20,9 @@ body {
 header {
     background-color: darkolivegreen;
     color: rgb(255, 255, 255);
-    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
 .conteudo {
@@ -64,4 +66,42 @@ aside {
 
 header, nav, main, footer {
     padding: 20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+* {
+    border-radius: 15px !important;
+}
+
+img {
+    width: 150px;
+    height: auto;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+header, nav, main, section, aside, footer {
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+section {
+    line-height: 1.6;
 }
