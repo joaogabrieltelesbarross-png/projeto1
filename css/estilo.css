@@ -1,0 +1,67 @@
+body {
+    background-color: rgb(124, 202, 124);
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    margin: 0%;
+
+    h3{
+        color: rgb(255, 255, 255);
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+header {
+    background-color: darkolivegreen;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.conteudo {
+    display: flex;
+}
+
+nav {
+    width: 70%;
+    background-color: rgba(85, 107, 47, 0.647);
+    color: rgb(255, 255, 255);
+}
+
+main {
+    width: 70%;
+    background-color: rgb(93, 67, 45);
+    color: rgb(255, 255, 255);
+    display: flex;
+}
+
+footer {
+    background-color: rgb(103, 142, 36);
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+section {
+    background-color: rgb(55, 73, 23);
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    width: 80%;
+    text-align: justify;
+}
+
+aside {
+    background-color: rgb(47, 107, 58);
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    width: 20%;
+    margin-left: 20px;
+}
+
+header, nav, main, footer {
+    padding: 20px;
+}
