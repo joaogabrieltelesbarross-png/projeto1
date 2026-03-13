@@ -17,22 +17,56 @@ body {
     margin: auto;
 }
 
-header {
+.navbar-topo {
     background-color: darkolivegreen;
     color: rgb(255, 255, 255);
     display: flex;
     align-items: center;
     gap: 20px;
+    padding: 15px 40px;
+    justify-content: space-between;
+}
+
+.menu-topo {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu-topo a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-topo a:hover {
+    color: chartreuse;
 }
 
 .conteudo {
     display: flex;
 }
 
-nav {
+.menu-lateral {
     width: 70%;
     background-color: rgba(85, 107, 47, 0.647);
     color: rgb(255, 255, 255);
+}
+
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-lateral li {
+    border-bottom: 1px solid;
+}
+
+.menu-lateral a {
+    display: block;
+    padding: 7px;
+    text-decoration: none;
 }
 
 main {
@@ -76,7 +110,7 @@ nav a{
 }
 
 nav a:hover{
-    color:yellow;
+    color:rgb(54, 137, 51);
 }
 
 * {
